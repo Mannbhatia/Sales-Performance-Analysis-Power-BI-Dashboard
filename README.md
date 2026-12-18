@@ -105,3 +105,16 @@ The shipment dataset contains 6,113 records covering February 2023 to February 2
 ## Project Objective
 
 The purpose of this project is to demonstrate practical Power BI skills by developing an interactive sales performance dashboard that supports business monitoring and analysis.
+
+## 👋 About Me
+
+Hi, I'm Mann Bhatia, I'm a Computer Science graduate passionate about Data Analytics and SQL.
+
+I'm currently building my skills in SQL, Excel, and Power BI, with a strong interest in data cleaning, data transformation, and data visualization.
+
+I enjoy learning new technologies, solving problems, and working on practical projects to improve my analytical skills.
+
+I'm continuously learning and working towards becoming a skilled Data Analyst.
+
+[LinkedIn](https://www.linkedin.com/in/mann-bhatia/)
+
